@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Flappy Bird — JS Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="center">
+    <div class="card">
+      <h1 class="title">Flappy Bird — Clone</h1>
+      <div class="canvas-wrap">
+        <canvas id="game" width="480" height="640"></canvas>
+        <div id="overlay" class="overlay">
+          <div id="start-screen" class="screen">
+            <h2>Click / Tap / Space to start</h2>
+            <p>Tap or press <strong>Space</strong> to flap</p>
+            <button id="start-btn" class="btn">Start Game</button>
+          </div>
+
+          <div id="gameover-screen" class="screen hidden">
+            <h2>Game Over</h2>
+            <p id="final-score"></p>
+            <p id="best-score"></p>
+            <button id="retry-btn" class="btn">Play Again</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="info">
+        <div>Score: <span id="score">0</span></div>
+        <div>Best: <span id="best">0</span></div>
+      </div>
+
+      <p class="hint">Controls: <strong>Space</strong> or click / tap</p>
+      <p class="credit">©2025-IzumiToshiaki</p>
+    </div>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
